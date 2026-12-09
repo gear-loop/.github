@@ -2,8 +2,8 @@
 
 <a href="https://gearloop-br.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amigos-do-rock/.github/main/profile/img/logo-escuro.svg">
-    <img alt="Gear Loop" src="https://raw.githubusercontent.com/amigos-do-rock/.github/main/profile/img/logo.svg" width="260">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gear-loop/.github/main/profile/img/logo-escuro.svg">
+    <img alt="Gear Loop" src="https://raw.githubusercontent.com/gear-loop/.github/main/profile/img/logo.svg" width="260">
   </picture>
 </a>
 
